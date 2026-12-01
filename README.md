@@ -1,0 +1,1 @@
+# avtomaticheskaya-publikatsiya
